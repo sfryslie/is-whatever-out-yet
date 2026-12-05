@@ -55,9 +55,7 @@
             "label": "Gas",
             "category": "Resources",
             "answer": "No?",
-            "detail": "I think we still have reserves.",
-            "countdownLabel": "$3.50/gal",
-            "countdownSub": "U.S. average · AAA"
+            "detail": "I think we still have reserves."
         }
     ]
 }
