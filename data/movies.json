@@ -18,13 +18,15 @@
             "id": "dune-3",
             "label": "Dune: Part Three",
             "category": "Movies",
-            "releaseDate": "2026-12-18"
+            "releaseDate": "2026-12-18",
+            "since": "2026-12-18"
         },
         {
             "id": "avengers-doomsday",
             "label": "Avengers: Doomsday",
             "category": "Movies",
-            "releaseDate": "2026-12-18"
+            "releaseDate": "2026-12-18",
+            "since": "2026-12-18"
         },
         {
             "id": "air-bud-returns",
